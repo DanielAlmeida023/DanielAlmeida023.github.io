@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Almeida — Backend &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Daniel Armando Almeida Salvador — 8th-semester Computer Engineering student at PUCP. Backend, Clean Architecture, Full-Stack Web & Mobile, C1 English." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>daniel.almeida</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#credentials" data-i18n="nav.credentials">Credentials</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="langToggle" class="chip-btn" type="button" aria-label="Switch language">ES</button>
+        <button id="themeToggle" class="chip-btn" type="button" aria-label="Toggle theme">☀</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        <span data-i18n="hero.status">Available for Remote Roles &amp; Internships · Lima, Peru (UTC-5)</span>
+      </div>
+
+      <h1 data-i18n="hero.title">Backend &amp; Full-Stack Engineer building resilient systems.</h1>
+      <p class="hero-lead" data-i18n="hero.lead">
+        8th-semester Computer Engineering student at PUCP. I design clean backend architectures, OpenAPI contracts, and full-stack web &amp; mobile products—backed by C1 Advanced English.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+        <a href="./assets/cv/CV_Daniel_Almeida_EN.pdf" download class="btn btn-secondary" data-i18n="hero.ctaCvEn">Download CV (EN)</a>
+        <a href="./assets/cv/CV_Daniel_Almeida_ES.pdf" download class="btn btn-secondary" data-i18n="hero.ctaCvEs">Descargar CV (ES)</a>
+      </div>
+
+      <div class="hero-links">
+        <a href="https://github.com/DanielAlmeida023" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>/</span>
+        <a href="https://www.linkedin.com/in/almeidasalvadordaniel" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>/</span>
+        <button type="button" class="link-btn" id="copyEmailHero">danielarmando023@gmail.com</button>
+      </div>
+    </section>
+
+    <!-- ABOUT & STACK -->
+    <section id="about" class="section container">
+      <div class="section-head">
+        <h2 data-i18n="about.heading">About &amp; Stack</h2>
+        <p data-i18n="about.sub">Focused on backend reliability, formal software design, and end-to-end delivery.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="card spotlight-card about-card">
+          <h3 data-i18n="about.bioTitle">Engineering Mindset</h3>
+          <p data-i18n="about.bio1">
+            I enjoy turning ambiguous product ideas into well-documented, testable software systems. My strongest focus is Backend Engineering (Node.js, TypeScript, NestJS, Python, PostgreSQL/PostGIS), while collaborating comfortably across Next.js and Flutter clients.
+          </p>
+          <p data-i18n="about.bio2">
+            Beyond code, I emphasize C4/arc42 architecture, OpenAPI 3.1 contracts, ISO 29148 requirements, and automated testing so teams can ship with confidence.
+          </p>
+        </div>
+
+        <div class="card spotlight-card stack-card">
+          <h3 data-i18n="about.stackTitle">Core Technologies</h3>
+          <div class="stack-groups">
+            <div class="stack-group">
+              <span class="stack-label" data-i18n="stack.backend">Backend &amp; APIs</span>
+              <div class="tags">
+                <span>Node.js</span><span>TypeScript</span><span>NestJS</span><span>Fastify</span><span>OpenAPI 3.1</span><span>Python</span><span>Java</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <span class="stack-label" data-i18n="stack.data">Databases &amp; Cloud</span>
+              <div class="tags">
+                <span>PostgreSQL / PostGIS</span><span>Prisma</span><span>Redis Streams</span><span>BullMQ</span><span>AWS · Azure · GCP</span><span>Ansible</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <span class="stack-label" data-i18n="stack.frontend">Web &amp; Mobile</span>
+              <div class="tags">
+                <span>Next.js</span><span>React</span><span>Flutter</span><span>Tailwind CSS</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <span class="stack-label" data-i18n="stack.arch">Architecture &amp; QA</span>
+              <div class="tags">
+                <span>Clean Architecture</span><span>C4 &amp; arc42</span><span>GoF Patterns</span><span>Vitest</span><span>GitHub Actions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <h2 data-i18n="projects.heading">Selected Projects</h2>
+        <p data-i18n="projects.sub">Click a featured project to inspect architecture details and diagrams.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- LIVORA -->
+        <article class="card spotlight-card project-card featured" data-modal="livora">
+          <div class="project-top">
+            <span class="badge badge-private" data-i18n="proj.livora.badge">Private Startup</span>
+            <span class="mono-meta">2026</span>
+          </div>
+          <h3>Livora</h3>
+          <p class="project-desc" data-i18n="proj.livora.desc">
+            Fintech-eco recycling traceability platform with OSRM routing, double-entry ledger, transactional outbox, and Stellar/Soroban rewards.
+          </p>
+          <div class="metrics-row">
+            <span>121 OpenAPI routes</span>
+            <span>28 PostGIS tables</span>
+            <span>15 FSMs · 11 ADRs</span>
+          </div>
+          <div class="tags">
+            <span>NestJS</span><span>Fastify</span><span>Prisma</span><span>PostGIS</span><span>Redis</span><span>Stellar</span><span>Flutter</span>
+          </div>
+          <div class="project-actions">
+            <button type="button" class="text-link" data-open-modal="livora" data-i18n="proj.inspectArch">Inspect architecture</button>
+          </div>
+        </article>
+
+        <!-- TROKI PUCP -->
+        <article class="card spotlight-card project-card featured" data-modal="troki">
+          <div class="project-top">
+            <span class="badge badge-award" data-i18n="proj.troki.badge">2nd Place · CIDE PUCP</span>
+            <span class="mono-meta">11/2026</span>
+          </div>
+          <h3>Troki PUCP (Reuso Lab)</h3>
+          <p class="project-desc" data-i18n="proj.troki.desc">
+            University circular economy platform with Clean Architecture (IoC), SHA-256 ledger, Ed25519 ephemeral QR verification, and 50m Haversine geofencing.
+          </p>
+          <div class="metrics-row">
+            <span>33 Vitest tests + CI</span>
+            <span>24 API endpoints</span>
+            <span>ISO 29148 &amp; arc42</span>
+          </div>
+          <div class="tags">
+            <span>Node.js</span><span>TypeScript</span><span>Clean Arch</span><span>Vitest</span><span>Ed25519</span><span>SHA-256</span>
+          </div>
+          <div class="project-actions">
+            <button type="button" class="text-link" data-open-modal="troki" data-i18n="proj.inspectDetails">View technical details</button>
+            <a href="https://github.com/DanielAlmeida023/Troki" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- MEDICALERT -->
+        <article class="card spotlight-card project-card featured" data-modal="medicalert">
+          <div class="project-top">
+            <span class="badge badge-arch" data-i18n="proj.medic.badge">System Architecture</span>
+            <span class="mono-meta">2026</span>
+          </div>
+          <h3>MedicAlert</h3>
+          <p class="project-desc" data-i18n="proj.medic.desc">
+            End-to-end C4 architecture, 4 UML sequence scenarios (SOS escalation &amp; B2B health auth), GoF patterns (State, Adapter, Observer), and enterprise persistence patterns.
+          </p>
+          <div class="metrics-row">
+            <span>4 C4 Component Views</span>
+            <span>4 UML Sequences</span>
+            <span>GoF &amp; Persistence</span>
+          </div>
+          <div class="tags">
+            <span>C4 Model</span><span>UML</span><span>GoF Patterns</span><span>SQLite</span><span>Draw.io</span>
+          </div>
+          <div class="project-actions">
+            <button type="button" class="text-link" data-open-modal="medicalert" data-i18n="proj.viewDiagrams">View C4 &amp; UML gallery</button>
+            <a href="https://github.com/DanielAlmeida023/MedicAlert" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- INTI-3K -->
+        <article class="card spotlight-card project-card">
+          <div class="project-top">
+            <span class="badge" data-i18n="proj.inti.badge">Hackathon IA PUCP</span>
+            <span class="mono-meta">2026</span>
+          </div>
+          <h3>INTI-3K (PASSWORD_IAPUCP)</h3>
+          <p class="project-desc" data-i18n="proj.inti.desc">
+            3km microclimate frost-alert downscaling over Cordillera Blanca from 27km GFS data using PyTorch (EnsembleV8) and a 3D tactical viewer.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>PyTorch</span><span>AI Modeling</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/DanielAlmeida023/PASSWORD_IAPUCP" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- TRACESECURE -->
+        <article class="card spotlight-card project-card">
+          <div class="project-top">
+            <span class="badge" data-i18n="proj.trace.badge">EthLima Hackathon</span>
+            <span class="mono-meta">2025</span>
+          </div>
+          <h3>TraceSecure</h3>
+          <p class="project-desc" data-i18n="proj.trace.desc">
+            Blockchain supply-chain traceability ecosystem (issuer &amp; receiver Next.js apps) with QR verification and role-based Smart Contracts on Scroll Sepolia.
+          </p>
+          <div class="tags">
+            <span>TypeScript</span><span>Next.js</span><span>Smart Contracts</span><span>QR</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/DanielAlmeida023/traceability-smart-contract" target="_blank" rel="noopener noreferrer" class="text-link">Issuer Repo ↗</a>
+            <a href="https://github.com/DanielAlmeida023/blockchain-receiver-app" target="_blank" rel="noopener noreferrer" class="text-link">Receiver Repo ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS & DRIVE -->
+    <section id="credentials" class="section container">
+      <div class="section-head">
+        <h2 data-i18n="cred.heading">Credentials &amp; Awards</h2>
+        <p data-i18n="cred.sub">Verified language proficiency, technical specializations, and hackathon recognitions.</p>
+      </div>
+
+      <div class="cred-grid">
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">03/2026</span>
+          <h3 data-i18n="cred.c1.title">Advanced English — C1 (CEFR)</h3>
+          <p data-i18n="cred.c1.desc">Idiomas PUCP · Verified digital certificate (Intellisign).</p>
+        </div>
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">12/2026</span>
+          <h3 data-i18n="cred.cide.title">2nd Place — Environmental Innovation</h3>
+          <p data-i18n="cred.cide.desc">CIDE PUCP · Team Reuso Lab (Troki PUCP), Demo Day 11/2026.</p>
+        </div>
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">02/2026</span>
+          <h3 data-i18n="cred.sundai.title">AI Agents Builder (LangChain &amp; LangGraph)</h3>
+          <p data-i18n="cred.sundai.desc">Sundai.latam &amp; NTT Data · Stateful human-in-the-loop agent workflows.</p>
+        </div>
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">2024 – 2026</span>
+          <h3 data-i18n="cred.uni.title">CTIC UNI Program (20/20 Honors)</h3>
+          <p data-i18n="cred.uni.desc">Pentesting C|PTA, Ansible + AI, Cloud AWS-Azure-GCP, R&amp;D+I+E, Data Science EDA, Cybersoc C|CS (19/20), Scrum &amp; PMI.</p>
+        </div>
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">10/2025</span>
+          <h3 data-i18n="cred.sap.title">SAP Business One Key User</h3>
+          <p data-i18n="cred.sap.desc">Global Tecnologías Academy · Academic Excellence recognition.</p>
+        </div>
+        <div class="card spotlight-card cred-item">
+          <span class="mono-meta">08/2024</span>
+          <h3 data-i18n="cred.reinventa.title">Winner — Climate Action Challenge</h3>
+          <p data-i18n="cred.reinventa.desc">RE-INVENTA 2 Research &amp; Innovation Seedbed, PUCP.</p>
+        </div>
+      </div>
+
+      <div class="card spotlight-card drive-banner">
+        <div>
+          <h3 data-i18n="drive.title">Full Certificates Archive &amp; Resumes</h3>
+          <p data-i18n="drive.desc">Download my 1-page ATS resumes directly or access my verified certificates folder on Google Drive.</p>
+        </div>
+        <div class="drive-actions">
+          <a href="./assets/cv/CV_Daniel_Almeida_EN.pdf" download class="btn btn-primary" data-i18n="drive.cvEn">CV English (PDF)</a>
+          <a href="./assets/cv/CV_Daniel_Almeida_ES.pdf" download class="btn btn-secondary" data-i18n="drive.cvEs">CV Español (PDF)</a>
+          <a id="driveLink" href="https://drive.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="drive.folder">Certificates Drive ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="card spotlight-card contact-box">
+        <h2 data-i18n="contact.heading">Let's build something together.</h2>
+        <p data-i18n="contact.sub">Open to remote Backend / Full-Stack opportunities and pre-professional internships.</p>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" id="copyEmailBtn" data-i18n="contact.copyEmail">Copy Email: danielarmando023@gmail.com</button>
+          <a href="https://www.linkedin.com/in/almeidasalvadordaniel" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="https://github.com/DanielAlmeida023" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Daniel Armando Almeida Salvador · Lima, Peru (UTC-5)</span>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project Details</h3>
+        <button type="button" class="chip-btn" id="closeModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
