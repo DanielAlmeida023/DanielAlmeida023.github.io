@@ -147,8 +147,15 @@ const modalContent = {
           </ul>
         </div>
         <div class="case-section">
-          <h4>Clients &amp; Ecosystem</h4>
-          <p>Multi-client ecosystem spanning a <strong>Flutter 3.24+</strong> mobile app, <strong>Next.js 15</strong> corporate portal, and dedicated landing page. <em>(Public Landing &amp; Play Store links coming soon.)</em></p>
+          <h4>App &amp; Landing Screenshots</h4>
+          <div class="livora-gallery">
+            <figure><img src="./assets/images/livora-app-login.png" alt="Livora Mobile Login" loading="lazy" /><figcaption>Flutter App — Login</figcaption></figure>
+            <figure><img src="./assets/images/livora-app-register.png" alt="Livora Mobile Roles" loading="lazy" /><figcaption>Flutter App — 4 Roles</figcaption></figure>
+            <figure><img src="./assets/images/livora-landing-shot.png" alt="Livora Landing Page" loading="lazy" /><figcaption>Web Landing Page</figcaption></figure>
+          </div>
+        </div>
+        <div class="case-links">
+          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play Store ↗</a>
         </div>
       `
     },
@@ -180,8 +187,15 @@ const modalContent = {
           </ul>
         </div>
         <div class="case-section">
-          <h4>Clientes y Ecosistema</h4>
-          <p>Ecosistema multiplataforma con app móvil en <strong>Flutter 3.24+</strong>, portal web en <strong>Next.js 15</strong> y landing page propia. <em>(Enlaces públicos de Landing y Play Store por añadir.)</em></p>
+          <h4>Capturas de la App Móvil y Landing</h4>
+          <div class="livora-gallery">
+            <figure><img src="./assets/images/livora-app-login.png" alt="Livora App Login" loading="lazy" /><figcaption>App Flutter — Login</figcaption></figure>
+            <figure><img src="./assets/images/livora-app-register.png" alt="Livora App Roles" loading="lazy" /><figcaption>App Flutter — 4 Roles</figcaption></figure>
+            <figure><img src="./assets/images/livora-landing-shot.png" alt="Livora Landing Page" loading="lazy" /><figcaption>Landing Page Web</figcaption></figure>
+          </div>
+        </div>
+        <div class="case-links">
+          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play Store ↗</a>
         </div>
       `
     }

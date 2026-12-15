@@ -677,6 +677,42 @@ h1, h2, h3 {
   object-fit: contain;
 }
 
+.livora-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.6fr;
+  gap: 12px;
+  margin-top: 12px;
+  align-items: start;
+}
+
+.livora-gallery figure {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px;
+  background: var(--bg);
+}
+
+.livora-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+.livora-gallery figcaption {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-top: 6px;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .livora-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Toast */
 .toast {
   position: fixed;
