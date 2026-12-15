@@ -806,7 +806,7 @@ h1, h2, h3 {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 540px) {
   .container {
     padding-inline: 16px;
   }
