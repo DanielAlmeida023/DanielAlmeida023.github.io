@@ -30,8 +30,8 @@ const i18n = {
     "proj.medic.desc": "End-to-end C4 architecture, 4 UML sequence scenarios (SOS escalation & B2B health auth), GoF patterns (State, Adapter, Observer), and enterprise persistence patterns.",
     "proj.inti.badge": "Hackathon IA PUCP",
     "proj.inti.desc": "3km microclimate frost-alert downscaling over Cordillera Blanca from 27km GFS data using PyTorch (EnsembleV8) and a 3D tactical viewer.",
-    "proj.trace.badge": "EthLima Hackathon",
-    "proj.trace.desc": "Blockchain supply-chain traceability ecosystem (issuer & receiver Next.js apps) with QR verification and role-based Smart Contracts on Scroll Sepolia.",
+    "proj.trace.badge": "1st Place · EthLima Road to Devconnect",
+    "proj.trace.desc": "Blockchain supply-chain traceability ecosystem (issuer & receiver Next.js apps) with QR verification on Scroll Sepolia; 1st Place winner, earning a spot at Devconnect Argentina.",
     "proj.viewMore": "View more ›",
     "cred.heading": "Credentials & Awards",
     "cred.sub": "Verified language proficiency, technical specializations, and hackathon recognitions.",
@@ -88,8 +88,8 @@ const i18n = {
     "proj.medic.desc": "Arquitectura C4 completa, 4 escenarios de secuencia UML (escalamiento SOS y auth B2B), patrones GoF (State, Adapter, Observer) y persistencia empresarial.",
     "proj.inti.badge": "Hackathon IA PUCP",
     "proj.inti.desc": "Downscaling microclimático a 3 km para alerta de heladas en la Cordillera Blanca usando PyTorch (EnsembleV8) y visor táctico 3D.",
-    "proj.trace.badge": "EthLima Hackathon",
-    "proj.trace.desc": "Ecosistema de trazabilidad blockchain (apps emisor y receptor en Next.js) con verificación QR y Smart Contracts en Scroll Sepolia.",
+    "proj.trace.badge": "1.º Puesto · EthLima Road to Devconnect",
+    "proj.trace.desc": "Ecosistema de trazabilidad blockchain (apps emisor y receptor en Next.js) con verificación QR en Scroll Sepolia; ganador del 1.º puesto con pase a Devconnect Argentina.",
     "proj.viewMore": "Ver más ›",
     "cred.heading": "Certificaciones y Premios",
     "cred.sub": "Nivel de idioma verificado, especializaciones técnicas y reconocimientos en hackatones.",
@@ -364,12 +364,18 @@ const modalContent = {
   },
   tracesecure: {
     en: {
-      title: "TraceSecure — Blockchain Supply-Chain Traceability",
+      title: "TraceSecure — 1st Place, EthLima Road to Devconnect",
       html: `
         <div class="case-meta">
-          <span>EthLima Hackathon 2025</span>
+          <span>1st Place · EthLima Hackathon (Road to Devconnect)</span>
           <span>•</span>
-          <span>TypeScript + Next.js + Scroll Sepolia</span>
+          <span>Devconnect Argentina</span>
+          <span>•</span>
+          <span>2025</span>
+        </div>
+        <div class="case-section">
+          <h4>Overview &amp; Achievement</h4>
+          <p>Won <strong>1st Place</strong> at the <strong>Ethereum Lima Hackathon — Road to Devconnect</strong>, earning the opportunity to attend <strong>Devconnect in Argentina</strong> alongside international builders and engineering teams.</p>
         </div>
         <div class="case-section">
           <h4>Architecture</h4>
@@ -382,12 +388,18 @@ const modalContent = {
       `
     },
     es: {
-      title: "TraceSecure — Trazabilidad Blockchain con QR",
+      title: "TraceSecure — 1.º Puesto, EthLima Road to Devconnect",
       html: `
         <div class="case-meta">
-          <span>EthLima Hackathon 2025</span>
+          <span>1.º Puesto · EthLima Hackathon (Road to Devconnect)</span>
           <span>•</span>
-          <span>TypeScript + Next.js + Scroll Sepolia</span>
+          <span>Devconnect Argentina</span>
+          <span>•</span>
+          <span>2025</span>
+        </div>
+        <div class="case-section">
+          <h4>Resumen y Reconocimiento</h4>
+          <p>Ganador del <strong>1.º Puesto</strong> en el <strong>Ethereum Lima Hackathon — Road to Devconnect</strong>, obteniendo la oportunidad de asistir a <strong>Devconnect en Argentina</strong> junto a equipos e ingenieros internacionales.</p>
         </div>
         <div class="case-section">
           <h4>Arquitectura</h4>
