@@ -21,7 +21,7 @@ const i18n = {
     "stack.frontend": "Web & Mobile",
     "stack.arch": "Architecture & QA",
     "projects.heading": "Selected Projects",
-    "projects.sub": "Click a featured project to inspect architecture details and diagrams.",
+    "projects.sub": "Click \"View more ›\" on any project to inspect case studies, video demos, and architecture diagrams.",
     "proj.livora.badge": "Private Startup",
     "proj.livora.desc": "Fintech-eco recycling traceability platform with OSRM routing, double-entry ledger, transactional outbox, and Stellar/Soroban rewards.",
     "proj.troki.badge": "2nd Place · CIDE PUCP",
@@ -32,9 +32,7 @@ const i18n = {
     "proj.inti.desc": "3km microclimate frost-alert downscaling over Cordillera Blanca from 27km GFS data using PyTorch (EnsembleV8) and a 3D tactical viewer.",
     "proj.trace.badge": "EthLima Hackathon",
     "proj.trace.desc": "Blockchain supply-chain traceability ecosystem (issuer & receiver Next.js apps) with QR verification and role-based Smart Contracts on Scroll Sepolia.",
-    "proj.inspectArch": "Inspect architecture",
-    "proj.inspectDetails": "View technical details",
-    "proj.viewDiagrams": "View C4 & UML gallery",
+    "proj.viewMore": "View more ›",
     "cred.heading": "Credentials & Awards",
     "cred.sub": "Verified language proficiency, technical specializations, and hackathon recognitions.",
     "cred.c1.title": "Advanced English — C1 (CEFR)",
@@ -81,7 +79,7 @@ const i18n = {
     "stack.frontend": "Web & Móvil",
     "stack.arch": "Arquitectura & QA",
     "projects.heading": "Proyectos Destacados",
-    "projects.sub": "Haz clic en un proyecto para ver su arquitectura técnica y diagramas.",
+    "projects.sub": "Haz clic en \"Ver más ›\" en cualquier proyecto para explorar casos de estudio, video demo y diagramas.",
     "proj.livora.badge": "Startup Privada",
     "proj.livora.desc": "Plataforma fintech-ecológica de trazabilidad de reciclaje con ruteo OSRM, libro mayor de doble partida, transactional outbox y recompensas en Stellar/Soroban.",
     "proj.troki.badge": "2.º Puesto · CIDE PUCP",
@@ -92,9 +90,7 @@ const i18n = {
     "proj.inti.desc": "Downscaling microclimático a 3 km para alerta de heladas en la Cordillera Blanca usando PyTorch (EnsembleV8) y visor táctico 3D.",
     "proj.trace.badge": "EthLima Hackathon",
     "proj.trace.desc": "Ecosistema de trazabilidad blockchain (apps emisor y receptor en Next.js) con verificación QR y Smart Contracts en Scroll Sepolia.",
-    "proj.inspectArch": "Ver arquitectura",
-    "proj.inspectDetails": "Ver detalles técnicos",
-    "proj.viewDiagrams": "Ver galería C4 y UML",
+    "proj.viewMore": "Ver más ›",
     "cred.heading": "Certificaciones y Premios",
     "cred.sub": "Nivel de idioma verificado, especializaciones técnicas y reconocimientos en hackatones.",
     "cred.c1.title": "Inglés Avanzado — C1 (MCER)",
@@ -124,78 +120,266 @@ const i18n = {
 const modalContent = {
   livora: {
     en: {
-      title: "Livora — System Architecture (Private Startup)",
+      title: "Livora — Case Study (Startup Project)",
       html: `
-        <p>Livora's source code is private, but here is the high-level engineering scope I contributed to with the team:</p>
-        <ul class="modal-list">
-          <li><strong>API &amp; Contracts:</strong> OpenAPI 3.1 specification covering 121 routes and 51 DTOs across NestJS 11 &amp; Fastify.</li>
-          <li><strong>Persistence &amp; Geo:</strong> 28-table PostgreSQL 16 + PostGIS DDL with double-entry accounting ledger and transactional outbox.</li>
-          <li><strong>Reliability &amp; Async:</strong> Redis Streams &amp; BullMQ workers, 15 finite state machines (FSMs), and OSRM vehicular routing.</li>
-          <li><strong>Security &amp; Compliance:</strong> STRIDE threat model, 11 ADRs, and compliance with Peruvian Indecopi &amp; Data Protection (Ley 29733).</li>
-        </ul>
+        <div class="case-meta">
+          <span>Role: Backend &amp; Architecture</span>
+          <span>•</span>
+          <span>2026</span>
+          <span>•</span>
+          <span>Private Source Code</span>
+        </div>
+        <div class="livora-brand-banner">
+          <img src="./assets/images/livora-logotipo.png" alt="Livora Logo" />
+          <p style="margin:0;">Fintech-eco recycling traceability ecosystem connecting citizens, collectors, and partners with tokenized incentives.</p>
+        </div>
+        <div class="case-section">
+          <h4>The Problem</h4>
+          <p>Urban recycling lacks verifiable traceability, route optimization for collectors, and transparent audit trails for rewards and regulatory compliance.</p>
+        </div>
+        <div class="case-section">
+          <h4>Architecture &amp; Engineering Solution</h4>
+          <ul class="modal-list">
+            <li><strong>API &amp; Contracts:</strong> OpenAPI 3.1 specification covering <strong>121 routes</strong> and <strong>51 DTOs</strong> on NestJS 11 &amp; Fastify.</li>
+            <li><strong>Persistence &amp; Geo:</strong> <strong>28-table PostgreSQL 16 + PostGIS DDL</strong> with double-entry ledger, transactional outbox, and OSRM vehicular routing.</li>
+            <li><strong>Async &amp; Blockchain:</strong> Redis Streams, BullMQ workers, <strong>15 finite state machines (FSMs)</strong>, and Stellar/Soroban settlement.</li>
+            <li><strong>Governance:</strong> STRIDE threat model, 11 ADRs, and Peruvian Indecopi / Ley 29733 compliance.</li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <h4>Clients &amp; Ecosystem</h4>
+          <p>Multi-client ecosystem spanning a <strong>Flutter 3.24+</strong> mobile app, <strong>Next.js 15</strong> corporate portal, and dedicated landing page. <em>(Public Landing &amp; Play Store links coming soon.)</em></p>
+        </div>
       `
     },
     es: {
-      title: "Livora — Arquitectura de Sistema (Startup Privada)",
+      title: "Livora — Caso de Estudio (Proyecto Startup)",
       html: `
-        <p>El código fuente de Livora es privado, pero este es el alcance de ingeniería en el que trabajé junto al equipo:</p>
-        <ul class="modal-list">
-          <li><strong>APIs y Contratos:</strong> Especificación OpenAPI 3.1 con 121 rutas y 51 DTOs sobre NestJS 11 y Fastify.</li>
-          <li><strong>Persistencia y Geo:</strong> Esquema PostgreSQL 16 + PostGIS de 28 tablas con libro mayor de doble partida y transactional outbox.</li>
-          <li><strong>Confiabilidad:</strong> Redis Streams, BullMQ, 15 máquinas de estado (FSMs) y ruteo vehicular OSRM.</li>
-          <li><strong>Seguridad y Normativa:</strong> Modelo de amenazas STRIDE, 11 ADRs y cumplimiento de normativa peruana (Indecopi y Ley 29733).</li>
-        </ul>
+        <div class="case-meta">
+          <span>Rol: Backend &amp; Arquitectura</span>
+          <span>•</span>
+          <span>2026</span>
+          <span>•</span>
+          <span>Código Privado</span>
+        </div>
+        <div class="livora-brand-banner">
+          <img src="./assets/images/livora-logotipo.png" alt="Logo de Livora" />
+          <p style="margin:0;">Ecosistema fintech-ecológico de trazabilidad de reciclaje que conecta ciudadanos, recolectores y comercios con incentivos tokenizados.</p>
+        </div>
+        <div class="case-section">
+          <h4>El Problema</h4>
+          <p>La cadena de reciclaje urbano carece de trazabilidad verificable, optimización de rutas para recolectores y auditoría transparente de recompensas.</p>
+        </div>
+        <div class="case-section">
+          <h4>Arquitectura y Solución Técnica</h4>
+          <ul class="modal-list">
+            <li><strong>APIs y Contratos:</strong> Especificación OpenAPI 3.1 con <strong>121 rutas</strong> y <strong>51 DTOs</strong> en NestJS 11 y Fastify.</li>
+            <li><strong>Persistencia y Geo:</strong> Esquema <strong>PostgreSQL 16 + PostGIS de 28 tablas</strong> con libro mayor de doble partida, transactional outbox y ruteo OSRM.</li>
+            <li><strong>Procesamiento y Blockchain:</strong> Redis Streams, BullMQ, <strong>15 máquinas de estado (FSMs)</strong> y liquidación en Stellar/Soroban.</li>
+            <li><strong>Gobernanza:</strong> Modelo STRIDE, 11 ADRs y cumplimiento de normativa peruana (Indecopi y Ley 29733).</li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <h4>Clientes y Ecosistema</h4>
+          <p>Ecosistema multiplataforma con app móvil en <strong>Flutter 3.24+</strong>, portal web en <strong>Next.js 15</strong> y landing page propia. <em>(Enlaces públicos de Landing y Play Store por añadir.)</em></p>
+        </div>
       `
     }
   },
   troki: {
     en: {
-      title: "Troki PUCP (Reuso Lab) — Technical Architecture",
+      title: "Troki PUCP (Reuso Lab) — Case Study & Video Demo",
       html: `
-        <p>Awarded <strong>2nd Place</strong> at the CIDE PUCP Environmental Innovation Challenge (11/2026) with multi-university scalability.</p>
-        <ul class="modal-list">
-          <li><strong>Clean Architecture (IoC):</strong> Modular Node.js + TypeScript services decoupling domain use cases from persistence.</li>
-          <li><strong>Trust &amp; Security:</strong> Immutable SHA-256 token ledger, Ed25519 ephemeral QR codes (300s TTL), and 50m Haversine geofence check-in.</li>
-          <li><strong>Concurrency &amp; QA:</strong> 72h escrow with pessimistic stock locking + FIFO queue, backed by 33 Vitest unit &amp; E2E tests and GitHub Actions CI.</li>
-        </ul>
-        <p><a href="https://github.com/DanielAlmeida023/Troki" target="_blank" rel="noopener noreferrer" class="text-link">Open GitHub Repository ↗</a></p>
+        <div class="case-meta">
+          <span>2nd Place · CIDE PUCP</span>
+          <span>•</span>
+          <span>11/2026</span>
+          <span>•</span>
+          <span>Node.js + TypeScript</span>
+        </div>
+        <div class="case-section">
+          <h4>Core Flow Demo Video</h4>
+          <video class="case-video" controls playsinline preload="metadata">
+            <source src="./assets/videos/troki-demo.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+        <div class="case-section">
+          <h4>Problem &amp; Solution</h4>
+          <p>Students discard usable academic materials and equipment each semester. Built a circular-economy marketplace powered by non-monetary incentives (Trokilines) and safe on-campus handoffs.</p>
+          <ul class="modal-list">
+            <li><strong>Clean Architecture (IoC):</strong> Modular domain services decoupled from persistence.</li>
+            <li><strong>Trust &amp; Anti-Fraud:</strong> Immutable <strong>SHA-256 ledger</strong>, <strong>Ed25519 ephemeral QR</strong> (300s TTL), <strong>50m Haversine geofencing</strong>, and 72h escrow with FIFO stock locking.</li>
+            <li><strong>Quality &amp; Docs:</strong> <strong>33 Vitest unit &amp; E2E tests</strong> + GitHub Actions CI, ISO/IEC/IEEE 29148 SRS, and arc42/C4 docs.</li>
+          </ul>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/Troki" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Repository ↗</a>
+        </div>
       `
     },
     es: {
-      title: "Troki PUCP (Reuso Lab) — Arquitectura Técnica",
+      title: "Troki PUCP (Reuso Lab) — Caso de Estudio y Video Demo",
       html: `
-        <p><strong>2.º Puesto</strong> en el Reto de Innovación Ambiental CIDE PUCP (11/2026), diseñado para escalar a otras universidades.</p>
-        <ul class="modal-list">
-          <li><strong>Clean Architecture (IoC):</strong> Módulos desacoplados en Node.js + TypeScript con inyección de dependencias.</li>
-          <li><strong>Confianza y Seguridad:</strong> Ledger inmutable SHA-256, QR efímero Ed25519 (300 s) y check-in con geocerca Haversine de 50 m.</li>
-          <li><strong>Concurrencia y QA:</strong> Custodia 72 h con bloqueo pesimista y cola FIFO, validado con 33 tests en Vitest y CI en GitHub Actions.</li>
-        </ul>
-        <p><a href="https://github.com/DanielAlmeida023/Troki" target="_blank" rel="noopener noreferrer" class="text-link">Abrir Repositorio en GitHub ↗</a></p>
+        <div class="case-meta">
+          <span>2.º Puesto · CIDE PUCP</span>
+          <span>•</span>
+          <span>11/2026</span>
+          <span>•</span>
+          <span>Node.js + TypeScript</span>
+        </div>
+        <div class="case-section">
+          <h4>Video Demo del Flujo Principal</h4>
+          <video class="case-video" controls playsinline preload="metadata">
+            <source src="./assets/videos/troki-demo.mp4" type="video/mp4" />
+            Tu navegador no soporta video HTML5.
+          </video>
+        </div>
+        <div class="case-section">
+          <h4>Problema y Solución Técnica</h4>
+          <p>Cada ciclo los estudiantes desechan materiales académicos útiles. Construimos una plataforma de economía circular universitaria con incentivos no monetarios (Trokilines) y entregas presenciales seguras en campus.</p>
+          <ul class="modal-list">
+            <li><strong>Clean Architecture (IoC):</strong> Módulos de dominio desacoplados con inyección de dependencias.</li>
+            <li><strong>Seguridad y Confianza:</strong> <strong>Ledger inmutable SHA-256</strong>, <strong>QR efímero Ed25519</strong> (300 s), <strong>geocerca Haversine de 50 m</strong> y custodia de 72 h con cola FIFO.</li>
+            <li><strong>Calidad y Documentación:</strong> <strong>33 pruebas unitarias y E2E (Vitest)</strong> con CI en GitHub Actions, SRS ISO/IEC/IEEE 29148 y arquitectura arc42/C4.</li>
+          </ul>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/Troki" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver Repositorio en GitHub ↗</a>
+        </div>
       `
     }
   },
   medicalert: {
     en: {
-      title: "MedicAlert — C4 & UML Architecture Gallery",
+      title: "MedicAlert — Software Architecture Case Study",
       html: `
-        <p>Complete software architecture and GoF/persistence design for medication adherence and SOS emergency escalation.</p>
+        <div class="case-meta">
+          <span>Software Design &amp; Architecture</span>
+          <span>•</span>
+          <span>2026</span>
+          <span>•</span>
+          <span>C4 + UML + GoF</span>
+        </div>
+        <div class="case-section">
+          <h4>Overview &amp; Design Decisions</h4>
+          <p>Comprehensive architectural blueprint for medication adherence, caregiver notifications, and SOS emergency escalation integrated with B2B health centers.</p>
+          <ul class="modal-list">
+            <li><strong>C4 Model:</strong> System Context, Containers, and <strong>4 Component views</strong> (Mobile App, Web Portal, Application Server, Orchestrator).</li>
+            <li><strong>Design &amp; Persistence Patterns:</strong> GoF (State, Adapter, Observer, B2B Gateway) + Class Table Inheritance, Foreign Key Mapping, and audit logs.</li>
+          </ul>
+        </div>
         <div class="diagram-grid">
           <figure><img src="./assets/diagrams/01_c4_contexto.png" alt="C4 Context Diagram" loading="lazy" /><figcaption>C4 Level 1 — Context</figcaption></figure>
           <figure><img src="./assets/diagrams/02_c4_contenedores.png" alt="C4 Containers Diagram" loading="lazy" /><figcaption>C4 Level 2 — Containers</figcaption></figure>
           <figure><img src="./assets/diagrams/06_c4_comp_servidor_app.png" alt="C4 Application Server Components" loading="lazy" /><figcaption>C4 Level 3 — App Server</figcaption></figure>
           <figure><img src="./assets/diagrams/14_sec_escenario1_sos.png" alt="UML SOS Sequence Diagram" loading="lazy" /><figcaption>UML Sequence — SOS Flow</figcaption></figure>
         </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/MedicAlert" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Architecture Repo ↗</a>
+        </div>
       `
     },
     es: {
-      title: "MedicAlert — Galería de Arquitectura C4 y UML",
+      title: "MedicAlert — Caso de Estudio de Arquitectura",
       html: `
-        <p>Arquitectura completa y diseño con patrones GoF y de persistencia para adherencia médica y escalamiento de emergencias SOS.</p>
+        <div class="case-meta">
+          <span>Diseño y Arquitectura de Software</span>
+          <span>•</span>
+          <span>2026</span>
+          <span>•</span>
+          <span>C4 + UML + GoF</span>
+        </div>
+        <div class="case-section">
+          <h4>Resumen y Decisiones de Diseño</h4>
+          <p>Diseño arquitectónico completo para adherencia a medicación, alertas a cuidadores y escalamiento SOS integrado con centros de salud B2B.</p>
+          <ul class="modal-list">
+            <li><strong>Modelo C4:</strong> Contexto, Contenedores y <strong>4 vistas de Componentes</strong> (App Móvil, Portal Web, Servidor de Aplicaciones y Orquestador).</li>
+            <li><strong>Patrones GoF y Persistencia:</strong> State, Adapter, Observer, Gateway B2B + Class Table Inheritance, Foreign Key Mapping y auditoría.</li>
+          </ul>
+        </div>
         <div class="diagram-grid">
           <figure><img src="./assets/diagrams/01_c4_contexto.png" alt="Diagrama C4 Contexto" loading="lazy" /><figcaption>C4 Nivel 1 — Contexto</figcaption></figure>
           <figure><img src="./assets/diagrams/02_c4_contenedores.png" alt="Diagrama C4 Contenedores" loading="lazy" /><figcaption>C4 Nivel 2 — Contenedores</figcaption></figure>
           <figure><img src="./assets/diagrams/06_c4_comp_servidor_app.png" alt="Diagrama C4 Servidor" loading="lazy" /><figcaption>C4 Nivel 3 — Servidor</figcaption></figure>
           <figure><img src="./assets/diagrams/14_sec_escenario1_sos.png" alt="Secuencia UML SOS" loading="lazy" /><figcaption>Secuencia UML — Flujo SOS</figcaption></figure>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/MedicAlert" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver Repositorio de Arquitectura ↗</a>
+        </div>
+      `
+    }
+  },
+  inti3k: {
+    en: {
+      title: "INTI-3K — Cordillera Blanca Frost Alert (IA PUCP 2026)",
+      html: `
+        <div class="case-meta">
+          <span>Hackathon IA PUCP 2026</span>
+          <span>•</span>
+          <span>Python + PyTorch</span>
+        </div>
+        <div class="case-section">
+          <h4>Problem &amp; Solution</h4>
+          <p>Global weather models (GFS ~27 km) are too coarse for Andean valleys (3,000–4,200 m). INTI-3K downscales GFS forecasts to a <strong>3 km grid (70×35)</strong> for temperature, relative humidity, and wind using a unified PyTorch ensemble (<code>EnsembleV8</code>), delivering frost alerts via a 100% keyless 3D tactical viewer.</p>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/PASSWORD_IAPUCP" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Repository ↗</a>
+        </div>
+      `
+    },
+    es: {
+      title: "INTI-3K — Alerta de Heladas 3 km (Hackathon IA PUCP 2026)",
+      html: `
+        <div class="case-meta">
+          <span>Hackathon IA PUCP 2026</span>
+          <span>•</span>
+          <span>Python + PyTorch</span>
+        </div>
+        <div class="case-section">
+          <h4>Problema y Solución</h4>
+          <p>El pronóstico global GFS (~27 km) es impreciso en la Cordillera Blanca (3,000–4,200 m). INTI-3K transforma esos datos en grillas de <strong>3 km (70×35)</strong> usando un ensamble PyTorch (<code>EnsembleV8</code>) y un visor táctico 3D sin llaves de API para ayudar a productores y municipios a decidir acciones contra heladas.</p>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/PASSWORD_IAPUCP" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver Repositorio en GitHub ↗</a>
+        </div>
+      `
+    }
+  },
+  tracesecure: {
+    en: {
+      title: "TraceSecure — Blockchain Supply-Chain Traceability",
+      html: `
+        <div class="case-meta">
+          <span>EthLima Hackathon 2025</span>
+          <span>•</span>
+          <span>TypeScript + Next.js + Scroll Sepolia</span>
+        </div>
+        <div class="case-section">
+          <h4>Architecture</h4>
+          <p>Two-sided Next.js &amp; TypeScript decentralized application connecting product issuers and receivers on Scroll Sepolia via the <code>TraceabilityV1</code> smart contract, MetaMask signing, QR batch generation, and role-based receiver verification (<code>RECEIVER_ROLE</code>).</p>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/traceability-smart-contract" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Issuer App Repo ↗</a>
+          <a href="https://github.com/DanielAlmeida023/blockchain-receiver-app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Receiver App Repo ↗</a>
+        </div>
+      `
+    },
+    es: {
+      title: "TraceSecure — Trazabilidad Blockchain con QR",
+      html: `
+        <div class="case-meta">
+          <span>EthLima Hackathon 2025</span>
+          <span>•</span>
+          <span>TypeScript + Next.js + Scroll Sepolia</span>
+        </div>
+        <div class="case-section">
+          <h4>Arquitectura</h4>
+          <p>Sistema descentralizado en Next.js y TypeScript con dos aplicaciones (emisor y receptor) sobre Scroll Sepolia usando el contrato <code>TraceabilityV1</code>, firma con MetaMask, generación de QR por lote y validación automática de permisos (<code>RECEIVER_ROLE</code>).</p>
+        </div>
+        <div class="case-links">
+          <a href="https://github.com/DanielAlmeida023/traceability-smart-contract" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Repo Emisor ↗</a>
+          <a href="https://github.com/DanielAlmeida023/blockchain-receiver-app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Repo Receptor ↗</a>
         </div>
       `
     }
@@ -243,6 +427,13 @@ function copyEmail() {
   });
 }
 
+function closeModal() {
+  modal.hidden = true;
+  // Pause any playing video when closing
+  const vid = modalBody.querySelector("video");
+  if (vid) vid.pause();
+}
+
 function openModal(id) {
   const data = modalContent[id]?.[currentLang];
   if (!data) return;
@@ -255,15 +446,14 @@ langToggle.addEventListener("click", () => applyLanguage(currentLang === "en" ? 
 themeToggle.addEventListener("click", () => applyTheme(currentTheme === "dark" ? "light" : "dark"));
 document.getElementById("copyEmailBtn").addEventListener("click", copyEmail);
 document.getElementById("copyEmailHero").addEventListener("click", copyEmail);
-document.getElementById("closeModal").addEventListener("click", () => (modal.hidden = true));
-modal.addEventListener("click", (e) => { if (e.target === modal) modal.hidden = true; });
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") modal.hidden = true; });
+document.getElementById("closeModal").addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 
 document.querySelectorAll("[data-open-modal]").forEach((btn) => {
   btn.addEventListener("click", () => openModal(btn.getAttribute("data-open-modal")));
 });
 
-// Subtle cursor spotlight
 window.addEventListener("mousemove", (e) => {
   cursorGlow.style.left = `${e.clientX}px`;
   cursorGlow.style.top = `${e.clientY}px`;

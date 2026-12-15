@@ -621,6 +621,62 @@ h1, h2, h3 {
   text-align: center;
 }
 
+/* Case Study Modal Enhancements */
+.case-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.case-section {
+  margin-bottom: 16px;
+}
+
+.case-section h4 {
+  font-size: 0.96rem;
+  color: var(--text);
+  margin-bottom: 6px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.case-video {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #000;
+  margin-top: 8px;
+}
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.livora-brand-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.livora-brand-banner img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
 /* Toast */
 .toast {
   position: fixed;
