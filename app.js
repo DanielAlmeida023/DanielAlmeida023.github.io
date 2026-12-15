@@ -155,7 +155,8 @@ const modalContent = {
           </div>
         </div>
         <div class="case-links">
-          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play Store ↗</a>
+          <a href="https://grupolivoralabs.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Landing Page ↗</a>
+          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Google Play Store ↗</a>
         </div>
       `
     },
@@ -195,7 +196,8 @@ const modalContent = {
           </div>
         </div>
         <div class="case-links">
-          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play Store ↗</a>
+          <a href="https://grupolivoralabs.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Landing Page ↗</a>
+          <a href="https://play.google.com/store/apps/details?id=com.grupolivoralabs.livora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Google Play Store ↗</a>
         </div>
       `
     }
